@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 16px;
+      line-height: 1.5;
+      color: #111;
+    }
+    h1 { margin-bottom: 0; }
+    .muted { color: #666; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Last updated: January 15, 2026</p>
+
+  <p>
+    This application (“the App”) is a private, personal productivity application
+    intended for individual use only.
+  </p>
+
+  <h2>Information We Collect</h2>
+  <p>The App may collect:</p>
+  <ul>
+    <li>Basic account identifiers (such as email address)</li>
+    <li>Productivity-related data entered by the user</li>
+    <li>
+      Health and activity data retrieved from third-party services
+      (such as WHOOP), only when explicitly authorized by the user
+    </li>
+  </ul>
+
+  <h2>How Information Is Used</h2>
+  <p>Data is used exclusively to:</p>
+  <ul>
+    <li>Synchronize information between this app and a private web application</li>
+    <li>Display personal insights and productivity analytics to the user</li>
+    <li>Support authorized integrations requested by the user</li>
+  </ul>
+
+  <h2>Data Sharing</h2>
+  <p>
+    No personal data is sold, shared, or distributed to third parties, except:
+  </p>
+  <ul>
+    <li>
+      When required to operate user-authorized third-party integrations
+      (e.g., WHOOP APIs)
+    </li>
+    <li>When required by law</li>
+  </ul>
+
+  <h2>Data Storage and Security</h2>
+  <p>
+    Data is stored securely and is accessible only to the app owner.
+    Reasonable measures are used to protect all stored information.
+  </p>
+
+  <h2>User Control</h2>
+  <p>
+    The user may revoke third-party integration access at any time
+    through the respective provider’s settings.
+  </p>
+
+  <h2>Children’s Privacy</h2>
+  <p>
+    This application is not intended for use by individuals under the age of 13.
+  </p>
+
+  <h2>Changes</h2>
+  <p>
+    This policy may be updated as needed. Updates will be reflected on this page.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    For questions regarding this Privacy Policy, contact:
+    <strong>Felipe.chiste@icloud.com</strong>
+  </p>
+</body>
+</html>
